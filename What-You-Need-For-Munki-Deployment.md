@@ -2,7 +2,7 @@ Munki requires very little to get started.
 
 Munki requires a repository, or a set of folders, on a web server. The repository serves as the central hub for your Munki installation and will house your manifests, catalogs, packages and package info files.  It does not care if you're running Apache, nginx, or even IIS. You will need to know what port the web server is operating on, and the hostname or IP address of the server. 
 
-You will need a base level directory, and then folders for the following items ```manifests```, ```catalogs```, ```pkgs```, ```pkgsinfo```, and ```icons```. The Unix version of creating this is:
+You will need a base level directory, and then folders for the following items ```manifests```, ```catalogs```, ```pkgs```, and ```pkgsinfo```. The Unix version of creating this is:
 
     mkdir munki_repo
     mkdir munki_repo/catalogs
