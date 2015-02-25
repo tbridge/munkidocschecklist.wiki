@@ -28,7 +28,7 @@ Invoked by Managed Software Center most often, this is triggered when a manual c
 
 ##### /Library/LaunchAgents/com.googlecode.munki.ManagedSoftwareCenter.plist
 
-Launches the Managed Software Center. Triggered by com.googlecode.munki.managedsoftwareupdate-check.plist.
+Launches the Managed Software Center. Triggered by com.googlecode.munki.managedsoftwareupdate-check.plist, which is in turn triggered when a background/automatic Munki run needs to notify the user of available updates.
 
 ##### /Library/LaunchAgents/com.googlecode.munki.MunkiStatus.plist
 
