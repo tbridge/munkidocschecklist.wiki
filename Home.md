@@ -10,14 +10,14 @@ Structure Documentation for Munki
 
 ### High Level Overview Objects
 
-1. [What You Need For Munki Deployment](https://github.com/tbridge/munkidocschecklist/wiki/What-You-Need-For-Munki-Deployment)
+1. [What You Need For Munki Deployment](What-You-Need-For-Munki-Deployment)
 2. Catalogs, Manifests, Packages: Anatomy of Munki
-3. How Munki Works
+3. How Munki Works (some of this may be covered here: https://github.com/munki/munki/wiki/Overview)
 4. Creating Manifests
 5. Working with Catalogs
 6. Importing Packages
 7. Advanced Package Controls (Update_for, Forced Installs, Pre & Postflight Scripts)
-8. Munki's launchd objects
+8. [Munki's launchd objects](Munki's-LaunchDaemons-and-LaunchAgents)
 
 ### Specific Demonstrations
 
