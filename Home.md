@@ -25,7 +25,8 @@ Structure Documentation for Munki
 2. Creating a manifest by hand
 3. Creating a test group using multiple catalogs
 4. Altering pkginfo files for use with Update_for and Forced Install keys
-5. 
+5. Adding an installs array to an existing pkginfo (and why you might want to do that)
+6.
 
 ### Other Niceties
 
