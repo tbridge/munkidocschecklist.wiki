@@ -11,25 +11,24 @@ Structure Documentation for Munki
 ### High Level Overview Objects
 
 1. [What You Need For Munki Deployment](What-You-Need-For-Munki-Deployment)
-2. Catalogs, Manifests, Packages: Anatomy of Munki
-3. How Munki Works (some of this may be covered here: https://github.com/munki/munki/wiki/Overview)
-4. Creating Manifests
-5. Working with Catalogs
-6. Importing Packages
-7. Advanced Package Controls (Update_for, Forced Installs, Pre & Postflight Scripts)
-8. [Munki's launchd objects](Munki's-LaunchDaemons-and-LaunchAgents)
+1. Catalogs, Manifests, Packages: Anatomy of Munki
+1. How Munki Works (some of this may be covered here: https://github.com/munki/munki/wiki/Overview)
+1. Creating Manifests
+1. Working with Catalogs
+1. Importing Packages
+1. Advanced Package Controls (Update_for, Forced Installs, Pre & Postflight Scripts)
+1. [Munki's launchd objects](Munki's-LaunchDaemons-and-LaunchAgents)
 
 ### Specific Demonstrations
 
 1. Importing an application
-2. Creating a manifest by hand
-3. Creating a test group using multiple catalogs
-4. Altering pkginfo files for use with Update_for and Forced Install keys
-5. Adding an installs array to an existing pkginfo (and why you might want to do that)
-6.
+1. Creating a manifest by hand
+1. Creating a test group using multiple catalogs
+1. Altering pkginfo files for use with Update_for and Forced Install keys
+1. Adding an installs array to an existing pkginfo (and why you might want to do that) 
 
 ### Other Niceties
 
 1. Video demonstrations?
-2. Related Projects?
-3. Deployment philosophy?
+1. Related Projects?
+1. Deployment philosophy?
