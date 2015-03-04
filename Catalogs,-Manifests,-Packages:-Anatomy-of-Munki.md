@@ -4,7 +4,7 @@ Munki consists of four major object types that you're going to need to be famili
 
 Much like a shipping manifest, Munki's Manifests are a list of items that must be checked off during a run of the Managed Software Center tools. Manifests are structured XML files that conform to the Apple PLIST DTD. They contain a number of key arrays designed to denote specific procedures.
 
-######Catalogs
+#####Catalogs
 
 Manifests require Catalogs to properly reference packages. Think of Catalogs like a retail store, and think of Manifests like a shopping list. All the items on a manifest need to be present in the Catalog for a successful run. This would also allow you to have different versions of a software package for a production catalog than for testing catalogs. 
 
